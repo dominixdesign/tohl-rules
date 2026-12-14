@@ -32,11 +32,3 @@ Der Versuch diese Regel über Hin- und Her-Trades zu untergraben ist ebenfalls n
 <alert type="warning">
 Wichtig: die Rostergröße muss nach einem Transfer immer erhalten bleiben. Eine korrekte Rostergröße liegt zwischen 32 Spielern (je 6 Center, Left Wings, Right Wings, 11 Defender, 3 Goalies) und 48 Spielern. Hätte ein Team durch einen Trade zu viele oder zu wenig Spieler, wird der Deal abgelehnt. Achtet also auf Eure Rostergröße.
 </alert>
-
-Entlassene Spieler landen immer im Free Agent-Pool 0 und sind von den GM‘s wie UFA-Spieler zu behandeln und anzuheuern. Hier zählt ausschließlich das Gehalt, es gibt weder Veto noch Bonus.
-
-Achja: Spieler, die entlassen werden, sind darüber ziemlich traurig. Wenn nun ein findiger GM auf die Idee kommt, einen Spieler zu entlassen, um ihn dann vom UFA-Markt zu einem deutlich kleineren Jahressalär heim ins Reich zu holen, wird der Spieler auch noch sauer und wird (diese Saison) keinen Vertrag mehr bei diesem Team unterzeichnen!
-
-Die Ligenleitung behält sich vor, bei Spaßvögeln, die es trotzdem mal versuchen wollen, den Spieler zum alten Gehalt, aber mit einer dauerhaften Suspension samt Transfersperre wieder einzusetzen! Kurzum: Entlassen geht, wieder verpflichten geht in dieser Saison nicht mehr – auch nicht durch Trade! Da ist der Spieler konsequent. Solltet Ihr auch sein!
-
-Neue Saison, neue Chance. Denn selbst das Gedächtnis des extravagantesten Spielers stellt sich in der Sommerpause auf Null. Warten oder fair sein lautet also die Devise.
